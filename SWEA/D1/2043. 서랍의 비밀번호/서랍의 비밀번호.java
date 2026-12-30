@@ -10,8 +10,9 @@ class Solution
         int S = sc.nextInt();
 		
         int count = 0;
-        for(int num=S; num<=T; num++){
+        while(S<=T){
         	count++;
+            S++;
         }
         
         System.out.println(count);
