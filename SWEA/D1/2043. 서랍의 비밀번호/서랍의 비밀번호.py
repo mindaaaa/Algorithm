@@ -1,3 +1,9 @@
 target, start = map(int, input().split())
 
-print(target-start+1)
+count = 0
+while True:
+    count += 1
+    if start == target:
+        break
+    start += 1
+print(count)
