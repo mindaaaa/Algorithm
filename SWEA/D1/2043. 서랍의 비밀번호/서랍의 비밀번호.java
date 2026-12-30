@@ -6,12 +6,15 @@ class Solution
 	public static void main(String args[]) throws Exception
 	{
 		Scanner sc = new Scanner(System.in);
-		int T;
-        int S;
-		T=sc.nextInt();
-        S=sc.nextInt();
+		int T = sc.nextInt();
+        int S = sc.nextInt();
+		
+        int count = 0;
+        for(int num=S; num<=T; num++){
+        	count++;
+        }
         
-        System.out.println(T-S+1);
+        System.out.println(count);
 
 	}
 }
